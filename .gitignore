@@ -1,0 +1,19 @@
+# Python
+pycache/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Database temporary files
+*.db-journal
